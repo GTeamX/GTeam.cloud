@@ -32,7 +32,9 @@
             icon: '<path d="M12 3l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V6l7-3z"/><line x1="9" y1="9" x2="15" y2="15"/><line x1="15" y1="9" x2="9" y2="15"/>' },
         { year: "2025", title: "GTeam's API", desc: "In direct link and pair with CoralGate. Provides global threat intelligence, risk assessment and IP informative API.",
             icon: '<circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3c2.5 2.5 4 6 4 9s-1.5 6.5-4 9c-2.5-2.5-4-6-4-9s1.5-6.5 4-9z"/>' },
-        { year: "2026", title: "Today", desc: "Still actively developing, maintaining and contributing to CoralGate, GTeam's Cloud and API. New project coming soon! (maybe...)",
+        { year: "2026", title: "Maintaining projects", desc: "Updating and maintaining CoralGate, API and Cloud. Keeping ISOs up to date and CoralGate with latest Minecraft version support.",
+            icon: '<polyline points="3 12 7 12 9 6 13 18 15 12 21 12"/>' },
+        { year: "2027", title: "Today", desc: "Still actively developing, maintaining and contributing to CoralGate, GTeam's Cloud and API. New project coming soon! (maybe...)",
             icon: '<polyline points="3 12 7 12 9 6 13 18 15 12 21 12"/>' },
     ];
 
