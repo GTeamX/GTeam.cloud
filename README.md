@@ -37,22 +37,7 @@ These services are made to be the easiest, most simple and straightforward possi
 
 We developed a proprietary, custom-built API hosted in Germany (fully GDPR-compliant) to determine IP reputation. The API is free, requires no authentication keys, and supports both IPv4 and IPv6.
 
-You can manually query the API using the following structure:
-`https://api.gteam.cloud/coralgate/v2/<ip_address>`
-
-**Examples:**
-- `https://api.gteam.cloud/coralgate/v2/185.65.134.164` *(Returns malicious)*
-- `https://api.gteam.cloud/coralgate/v2/9.9.9.9` *(Returns safe)*
-
-### False Positives
-
-If your ISP, domain name, or personal IP is falsely flagged and blocked by our API, please open a ticket on our [Discord](https://discord.gteam.cloud). Provide the affected IP addresses and their primary use case, and our support team will assist with whitelisting.
-
-**Traffic routinely blocked by the API:**
-Port/IP scanners, crawlers, MOTD/player-count fetchers, VPNs, proxies and automated hosting services (e.g., Shodan, OpenHeimer).
-
-**Traffic exempt from blocking:**
-Known voting sites and verified server lists.
+Learn more about it [here](https://gteam.cloud/api/#about).
 
 ## Contributing & Support
 
